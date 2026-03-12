@@ -1,0 +1,39 @@
+@import 'tailwindcss';
+@import 'tailwindcss/preflight.css' layer(base);
+
+@theme {
+  --color-primary-blue: #8fe0ff;
+  --color-primary-violet: #31255a;
+  --color-secondary-blue: #75b4e3;
+  --color-secondary-violet: #54416d;
+  --color-white: #fff;
+  --color-gray: #eaeaeaea;
+  --color-black: #222;
+}
+
+/* @layer base {
+  *,
+  ::before,
+  ::after {
+    @apply p-0 m-0 box-border;
+  }
+}
+
+body {
+  @apply font-sans font-normal not-italic text-black bg-white;
+  font-optical-sizing: auto;
+  font-size: 100%;
+  line-height: 1.65;
+}
+
+img {
+  @apply block max-w-full h-auto;
+}
+
+p {
+  @apply mx-0 mt-0 mb-4;
+}
+
+p:last-of-type {
+  @apply m-0;
+} */
